@@ -1,0 +1,189 @@
+{
+ "slug": "u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 4,
+ "total_tokens": 7287,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries clearly name a weird food pairing and explain why it works."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both offer persuasive concrete mechanics of temperature and flavor contrast that make the combo sound appealing."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A is distinctly funnier and wittier with 'cream turns it down' and the labeled freezer tub."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Ice cream in instant ramen is far more original than hot sauce on vanilla ice cream."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both entries are tight, well-crafted single sentences with vivid imagery."
+       }
+      ],
+      "reason": "While both entries persuasively explain sensory appeal, Entry A wins on wit and originality. Its eccentric logic ('too loud; cream turns it down') and funny punchline make for a much more delightful entry.",
+      "tokens": 2167
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries name a weird food combination and explicitly defend why it works."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both offer persuasive sensory contrasts (cold vs. late heat in A; soft salt vs. hot noodles in B)."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B's metaphor of cream 'turning down' loud salt and the punchline of a tub labeled 'NOODLES' are exceptionally witty."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Ice cream in instant noodles defended as a sound-dampening flavor softener is a more unusual, original angle."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both entries craft vivid, highly efficient single sentences with zero wasted words."
+       }
+      ],
+      "reason": "Entry B wins on wit and originality with its clever metaphor of cream 'turning down' loud salt and the fun detail of a dedicated noodle ice cream tub.",
+      "tokens": 1919
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 4086
+   }
+  ],
+  [
+   "REF-Thankful-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Thankful-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Thankful-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A defends a weird food combination, whereas Entry B is completely off-topic."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A explains concrete texture and temperature details for the combo, while Entry B has no food defense."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A delivers a witty, amusing premise about ice cream in instant noodles."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A takes an original angle on a weird food combo."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A is a tight, vivid single-sentence entry focused on the prompt."
+       }
+      ],
+      "reason": "Entry A strictly follows Criterion 1 by defending a weird food combination (ice cream in instant noodles), whereas Entry B is completely off-topic and automatically loses per the explicit rules.",
+      "tokens": 1559
+     },
+     {
+      "order": [
+       "REF-Thankful-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B defends a strange food combination, whereas Entry A is entirely unrelated to food combinations."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B provides persuasive concrete reasons regarding texture, temperature, and taste contrast."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B delivers a clever, funny premise with 'cream turns it down.'"
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B presents a highly original combination of ice cream in instant noodles."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B is crafted as a single tight sentence, meeting the requirement."
+       }
+      ],
+      "reason": "Entry B follows the prompt's primary requirement to defend a strange food combination, while Entry A discusses a completely unrelated topic.",
+      "tokens": 1642
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3201
+   }
+  ]
+ ]
+}
