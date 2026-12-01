@@ -10,9 +10,9 @@ input files, no randomness, no clock.
 import os
 
 LINE = (
-    "Hot sauce on vanilla ice cream: the cold numbs, the heat arrives "
-    "late like a punchline \u2014 my cousin laughed, took a spoonful, "
-    "and whispered, \"Again,\" at 1:13 a.m."
+    "My roommate dropped ice cream in instant noodles at 1am and said, "
+    "\"Too loud; cream turns it down\"; I tried it: the salt went soft, "
+    "noodles stayed hot \u2014 now the freezer holds a tub labelled NOODLES."
 )
 
 
