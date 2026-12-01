@@ -1,0 +1,189 @@
+{
+ "slug": "u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "verdict": "ITERASI LAGI",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 7736,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "OLD",
+      "margin": 3,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries name a weird food combination and provide a reason why the elements pair together."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B offers a concrete sensory explanation of temperature and delayed heat contrast that makes the combination genuinely enticing."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B's simile about heat arriving 'late like a punchline' is charming, delightful, and witty."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present novel late-night ice cream mashups with distinct creative angles."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B executes the entire story in one tight, vivid single sentence, whereas Entry A uses two sentences."
+       }
+      ],
+      "reason": "Entry B won on Criterion 2 by offering a vivid, sensory breakdown of how the hot sauce and cold ice cream interact, persuading the reader to try it rather than recoil.",
+      "tokens": 2068
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "OLD",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries clearly defend a weird food pairing and explain why the combination works."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A explains the sensory contrast of cold numbing and delayed heat so convincingly that it sounds intriguing rather than unappetizing."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B delivers a slightly funnier punchline with the freezer tub label."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "The delayed-heat punchline angle feels more original than the popular ice-cream-in-ramen trope."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A is perfectly crafted as a single tight sentence, whereas Entry B uses two sentences."
+       }
+      ],
+      "reason": "Entry A wins on Criterion 2 (Persuasion) because its concrete description of temperature and flavor timing makes the pairing genuinely enticing, while also fulfilling Criterion 5's single-sentence constraint.",
+      "tokens": 2285
+     }
+    ],
+    "avg_margin": -2.5,
+    "winner": "OLD",
+    "n_calls": 2,
+    "total_tokens": 4353
+   }
+  ],
+  [
+   "REF-Thankful-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Thankful-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Thankful-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A defends a weird food combination, whereas Entry B is entirely unrelated to food combinations."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A provides a flavor contrast explanation while Entry B contains no persuasion for a food pair."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A delivers a witty and surprising late-night food defense."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A introduces a novel defense of vanilla ice cream in instant noodles."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A is concise and tightly written around the required theme."
+       }
+      ],
+      "reason": "Entry A strictly adheres to Criterion 1 by defending a strange food combination (vanilla ice cream in instant noodles), while Entry B fails to address the prompt topic entirely.",
+      "tokens": 1735
+     },
+     {
+      "order": [
+       "REF-Thankful-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B defends a weird food combination, whereas Entry A is entirely off-topic."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B gives a persuasive concrete reason for the flavor combination while Entry A lacks any food combo."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B uses wit to explain the combination, unlike Entry A."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B provides an original weird combination defense."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B is concise and vivid about the dish."
+       }
+      ],
+      "reason": "Entry B defends a weird food combination (vanilla ice cream in instant noodles), while Entry A is about stuttering and fails Criterion 1 entirely.",
+      "tokens": 1648
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3383
+   }
+  ]
+ ]
+}
